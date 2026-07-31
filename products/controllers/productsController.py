@@ -3,8 +3,12 @@ from models.productsModel import Product
 from extensions import db
 
 def get_all_products():
-    products = Product.query.all()
-    return [serialize_product(products) for product in products], 200
+    products = Product.query.order_by(Product.id.asc()).all()
+    result=[]
+    for product in products:
+        result.append(serialize_product(product))
+    return result
+
 
 def get_product_by_id():
     product = Product.query.all()
@@ -19,7 +23,7 @@ def create_product(data):
         name=data['name'],
         price=data['price'],
         category=data['category'],
-        stock=data['phone'],
+        stock=data['stock'],
     )
     db.session.add(new_product)
     db.session.commit()
