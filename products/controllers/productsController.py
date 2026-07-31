@@ -10,13 +10,13 @@ def get_all_products():
     return result
 
 
-def get_product_by_id():
-    product = Product.query.all()
-    
+def get_product_by_id(product_id):
+    product = Product.query.get(product_id)
     if not product:
         return{ "mensaje:Producto no encontrado"}
     
     return serialize_product(product),200
+
 
 def create_product(data):
     new_product = Product(
@@ -48,7 +48,6 @@ def update_product(product_id,data):
     
 def delete_product(product_id):
     product = Product.query.get(product_id)
-    
     if not product:
         return{"mensaje":"Producto no encontrado"},404
     db.session.delete(product)
