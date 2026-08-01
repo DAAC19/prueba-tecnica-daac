@@ -11,7 +11,7 @@ EL proyecto se desarrollo con Python 3.11/Flask para un microservicio de CRUD pa
 
 ## Justificación
 
-El uso de FLask nos permite utilizar un desarrollo "sencillo" dentro de lo que es el uso de python. También otra ventanja es permitir hacer la conexión más sencilla con la base de datos asi como la creación de las tablas por medio de SQLAlchemy. El usar esta tecnologia haria que sea muy como pasta en su salsa. El usar un 
+El uso de FLask nos permite utilizar un desarrollo "sencillo" dentro de lo que es el uso de python. También otra ventanja es permitir hacer la conexión más sencilla con la base de datos asi como la creación de las tablas por medio de SQLAlchemy. El usar esta tecnologia haria que sea muy como pasta en su salsa y reduce el uso de código de SQL. El mantemiento de esta app se facilita al utilizar MVC como arquitectura debido a su desacoplamiento de responsabilidades, además de que se maneja en forma de microservicio lo que permite que sea un módulo indepentiente y pueda ser utilizado en otras aplicaciones.
 
 
 
