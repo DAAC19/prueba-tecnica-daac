@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+
+<div class="text-center">
+    <h1 class="mb-4">Sistema CRUD de Productos</h1>
+    <div class="row justify-content-center">
+        <div class="col-md-4">
+            <div class="card text-center shadow">
+                <div class="card-body">
+                    <h5 class="card-title">Productos</h5>
+                    <p class="card-text">Administra los productos registrados en el sistema.</p>
+                    <a href="/products" class="btn btn-outline-dark">Gestionar productos</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
