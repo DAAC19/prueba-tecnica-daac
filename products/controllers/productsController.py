@@ -13,7 +13,7 @@ def get_all_products():
 def get_product_by_id(product_id):
     product = Product.query.get(product_id)
     if not product:
-        return{ "mensaje":"Producto no encontrado"}
+        return{ "mensaje:Producto no encontrado"}
     
     return serialize_product(product),200
 
