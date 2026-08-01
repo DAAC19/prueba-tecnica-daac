@@ -2,7 +2,6 @@ from flask import Flask
 from config import Config
 from extensions import db
 from routes.productsRoutes import product_bp
-from routes.views import views_bp
 
 app = Flask(__name__, template_folder="templates")
 
